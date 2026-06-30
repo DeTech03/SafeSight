@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SafeSight</string>
+    <string name="menu_objek_desc">Tombol untuk membuka fitur deteksi objek dan rintangan</string>
+    <string name="menu_ocr_desc">Tombol untuk membuka fitur pembaca teks otomatis</string>
+    <string name="voice_cmd_desc">Tombol untuk memberikan perintah suara</string>
+    <string name="footer_text">Developed by Muhammad Fadhel Akbar</string>
+</resources>

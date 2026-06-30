@@ -1,0 +1,6 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_home" android:title="Beranda" android:icon="@drawable/ic_home" />
+    <item android:id="@+id/nav_detect" android:title="Deteksi" android:icon="@drawable/ic_camera" />
+    <item android:id="@+id/nav_ocr" android:title="Baca Teks" android:icon="@drawable/ic_text" />
+    <item android:id="@+id/nav_settings" android:title="Pengaturan" android:icon="@drawable/ic_settings" />
+</menu>
